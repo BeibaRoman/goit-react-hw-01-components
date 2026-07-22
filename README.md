@@ -1,16 +1,29 @@
-# React + Vite
+# React Components — Homework 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Навчальний проєкт на React: чотири незалежні компоненти (Profile, Statistics, FriendList, TransactionHistory), зібрані на одній сторінці. Практика роботи з пропсами, композицією компонентів та рендером колекцій.
 
-Currently, two official plugins are available:
+## Демо
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 [Дивитись онлайн](https://beibaroman.github.io/goit-react-hw-01-components/)
 
-## React Compiler
+## Технології
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- CSS Modules
 
-## Expanding the ESLint configuration
+## Компоненти
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Profile** — картка профілю користувача соціальної мережі
+- **Statistics** — статистика у вигляді списку з відсотками
+- **FriendList** — список друзів зі статусом онлайн/офлайн
+- **TransactionHistory** — таблиця історії транзакцій
+
+## Запуск локально
+
+\`\`\`bash
+git clone https://github.com/BeibaRoman/goit-react-hw-01-components.git
+cd goit-react-hw-01-components
+npm install
+npm run dev
+\`\`\`

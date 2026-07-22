@@ -1,0 +1,67 @@
+/* Statistics.module.css */
+
+.statistics {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.statistics + .statistics {
+  margin-top: 32px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a2e;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.statList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: #f7f7fb;
+  border: 1px solid #eaeaea;
+}
+
+.item:nth-child(4n + 1) {
+  background-color: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.item:nth-child(4n + 2) {
+  background-color: #fdf2f8;
+  border-color: #fbcfe8;
+}
+
+.item:nth-child(4n + 3) {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.item:nth-child(4n + 4) {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4b4b5c;
+}
+
+.percentage {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a2e;
+}

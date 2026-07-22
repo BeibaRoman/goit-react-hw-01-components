@@ -1,0 +1,44 @@
+/* TransactionHistory.module.css */
+
+.transactionHistory {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.transactionHistory thead {
+  background-color: #4f46e5;
+}
+
+.transactionHistory th {
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.transactionHistory td {
+  padding: 14px 20px;
+  font-size: 14px;
+  color: #1a1a2e;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.transactionHistory tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactionHistory tbody tr:nth-child(even) {
+  background-color: #f7f7fb;
+}
+
+.transactionHistory tbody tr:hover {
+  background-color: #eef2ff;
+}
